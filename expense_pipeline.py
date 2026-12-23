@@ -340,9 +340,27 @@ def analyze_with_retries(
             return analyze_with_gemini(client, claim, pdf_text, model)
         except genai_errors.APIError as exc:
             status = getattr(exc, "status_code", None)
+            if status is None:
+                status = getattr(exc, "code", None)
+            if status is not None:
+                status = str(status)
+            if status in {"429", "503"}:
+                status_code = int(status)
+            else:
+                status_code = None
+                error_text = str(exc)
+                if "429" in error_text:
+                    status_code = 429
+                elif "503" in error_text:
+                    status_code = 503
+
+            status = status_code
             if status not in {429, 503} or attempt >= max_retries:
                 raise
-            delay = (2**attempt) + random.uniform(0.0, 1.0)
+            if status == 429:
+                delay = (60 * (2**attempt)) + random.uniform(0.0, 5.0)
+            else:
+                delay = (2**attempt) + random.uniform(0.0, 1.0)
             print(
                 f"Temporary Gemini error {status}; retrying in {delay:.1f}s "
                 f"({attempt + 1}/{max_retries})",
@@ -649,7 +667,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--requests-per-minute",
         type=int,
-        default=12,
+        default=5,
         help="Maximum Gemini requests per minute",
     )
     parser.add_argument(

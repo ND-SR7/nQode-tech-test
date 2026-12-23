@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,Alcohol is not reimbursable under the expense policy.
+2,software,480.00,MANUAL_REVIEW,The software expense totals EUR 480.00; the reviewer should approve or reject the amount above EUR 200.00.
+3,accommodation,110.00,APPROVED,"The accommodation totals EUR 110.00 per night, within the EUR 120.00 limit."
+4,meal,60.00,APPROVED,"The meal totals EUR 60.00, within the EUR 80.00 client-meal limit."
+5,services,150.00,APPROVED,"The services expense totals EUR 150.00, within the EUR 200.00 approval limit."
+6,meal,25.00,APPROVED,"The meal totals EUR 25.00, within the EUR 30.00 policy limit."
+7,software,80.00,APPROVED,"The software expense totals EUR 80.00, within the EUR 200.00 approval limit."
+8,meal,18.00,APPROVED,"The meal totals EUR 18.00, within the EUR 30.00 policy limit."
+9,meal,95.00,REJECTED,"The meal totals EUR 95.00, above the EUR 80.00 policy limit."
+10,equipment,90.00,APPROVED,"The equipment expense totals EUR 90.00, within the EUR 200.00 approval limit."
+11,services,60.00,MANUAL_REVIEW,The business purpose is unclear; the reviewer should confirm why this expense was necessary.
+12,equipment,200.00,APPROVED,"The equipment expense totals EUR 200.00, within the EUR 200.00 approval limit."
+13,transport,10.00,MANUAL_REVIEW,"The claim states EUR 30.00, but the document states EUR 10.00; the reviewer should check the mismatch."
+14,software,49.00,APPROVED,"The software expense totals EUR 49.00, within the EUR 200.00 approval limit."
+15,equipment,-20.00,MANUAL_REVIEW,This is a negative credit or refund; the reviewer should verify whether it should be linked to an earlier expense.
+16,accommodation,115.00,APPROVED,"The accommodation totals EUR 115.00 per night, within the EUR 120.00 limit."
+17,accommodation,140.00,REJECTED,"The accommodation totals EUR 140.00 per night, above the EUR 120.00 limit."
+18,equipment,450.00,MANUAL_REVIEW,The equipment expense totals EUR 450.00; the reviewer should approve or reject the amount above EUR 200.00.
+19,meal,24.80,APPROVED,"The meal totals EUR 24.80, within the EUR 80.00 client-meal limit."
+20,transport,14.00,APPROVED,The taxi trip is documented as business-related and totals EUR 14.00.
+21,services,40.00,APPROVED,"The services expense totals EUR 40.00, within the EUR 200.00 approval limit."
+22,accommodation,300.00,REJECTED,"The accommodation totals EUR 300.00 per night, above the EUR 120.00 limit."
+23,meal,18.00,APPROVED,"The meal totals EUR 18.00, within the EUR 30.00 policy limit."
+24,transport,9.00,APPROVED,The document is public transport costing EUR 9.00; public transport is always approved.
+25,services,40.00,APPROVED,"The services expense totals EUR 40.00, within the EUR 200.00 approval limit."
+26,software,150.00,APPROVED,"The software expense totals EUR 150.00, within the EUR 200.00 approval limit."
+27,services,100.00,APPROVED,"The services expense totals EUR 100.00, within the EUR 200.00 approval limit."
+28,meal,40.00,REJECTED,"The meal totals EUR 40.00, above the EUR 30.00 policy limit."
+29,other,45.00,MANUAL_REVIEW,The business purpose is unclear; the reviewer should confirm why this expense was necessary.
+30,equipment,530.00,MANUAL_REVIEW,The equipment expense totals EUR 530.00; the reviewer should approve or reject the amount above EUR 200.00.
+31,services,35.00,APPROVED,"The services expense totals EUR 35.00, within the EUR 200.00 approval limit."
+32,transport,12.00,APPROVED,The document is public transport costing EUR 12.00; public transport is always approved.
+33,transport,12.00,APPROVED,The taxi trip is documented as business-related and totals EUR 12.00.
+34,equipment,150.00,APPROVED,"The equipment expense totals EUR 150.00, within the EUR 200.00 approval limit."
+35,software,-12.00,MANUAL_REVIEW,This is a negative credit or refund; the reviewer should verify whether it should be linked to an earlier expense.
+36,services,120.00,APPROVED,"The services expense totals EUR 120.00, within the EUR 200.00 approval limit."
+37,transport,59.90,APPROVED,The document is public transport costing EUR 59.90; public transport is always approved.
+38,software,12.00,APPROVED,"The software expense totals EUR 12.00, within the EUR 200.00 approval limit."
+39,transport,30.00,APPROVED,The document is public transport costing EUR 30.00; public transport is always approved.
+40,meal,6.00,APPROVED,"The meal totals EUR 6.00, within the EUR 30.00 policy limit."
