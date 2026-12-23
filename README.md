@@ -29,7 +29,8 @@ data/
     ...
 ```
 
-Create a Gemini API key at Google AI Studio and set it in the environment:
+Create a Gemini API key at
+[Google AI Studio](https://aistudio.google.com/api-keys) and set it in the environment:
 
 ```bash
 export GEMINI_API_KEY="your-key"
@@ -80,7 +81,7 @@ Rate and retry options:
 
 ```bash
 .venv/bin/python expense_pipeline.py \
-  --requests-per-minute 12 \
+  --requests-per-minute 5 \
   --max-retries 5
 ```
 
@@ -114,7 +115,8 @@ The document amount is rounded to two decimal places. If text cannot be extracte
 claim is marked `MANUAL_REVIEW` and the original PDF should be checked.
 
 Temporary HTTP 429 and 503 errors are retried with exponential backoff and jitter.
-Requests are also paced at 12 requests per minute by default.
+Requests are also paced at 5 requests per minute by default, with longer backoff for
+HTTP 429 quota responses.
 
 ## Tests
 
