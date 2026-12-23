@@ -32,3 +32,6 @@ Thumbs.db
 
 # Local pipeline cache
 .expense_pipeline_cache/
+
+# Data
+data/
